@@ -1,5 +1,5 @@
-declare @MergeTable varchar(max) = 'PRS_Employee'
-declare @condition_merge varchar(max) = 'PEMP_Id = @Id_From'
+declare @MergeTable varchar(max) = 'TableName'
+declare @condition_merge varchar(max) = 'Condition = @Id_From'
 declare @value_remaining varchar(max) = '@Id_To'
 declare @tbl int
 select @tbl = object_id from sys.tables where name = @MergeTable
